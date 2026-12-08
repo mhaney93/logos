@@ -10,6 +10,7 @@ export function ClauseSupportSidebar({
   support,
   category,
   hidden = false,
+  splitBelow = false,
   onClose,
   onShowArgument,
 }: {
@@ -18,6 +19,7 @@ export function ClauseSupportSidebar({
   support: string | null;
   category: string | null;
   hidden?: boolean;
+  splitBelow?: boolean;
   onClose: () => void;
   onShowArgument?: () => void;
 }) {
@@ -58,7 +60,7 @@ export function ClauseSupportSidebar({
         onClick={onClose}
         className="fixed inset-0 z-40 bg-black/20 dark:bg-black/50"
       />
-      <aside className="fixed top-0 right-0 z-50 flex h-full w-full max-w-md flex-col gap-4 overflow-y-auto border-l border-black/[.08] bg-background p-6 dark:border-white/[.145]">
+      <aside className={`fixed top-0 right-0 z-50 flex h-full w-full max-w-md flex-col gap-4 overflow-y-auto border-l border-black/[.08] bg-background p-6 dark:border-white/[.145] ${splitBelow ? "max-md:top-1/2 max-md:h-1/2" : ""}`}>
         <div className="flex items-start justify-between gap-3">
           <p className="font-medium">{text}</p>
           <button
