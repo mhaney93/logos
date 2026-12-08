@@ -91,7 +91,7 @@ export function ArgumentMap({
   return (
     <section
       aria-label="Argument map"
-      className="fixed inset-y-0 left-0 right-[min(28rem,100%)] z-50 flex flex-col gap-3 bg-background p-4"
+      className="fixed left-0 top-0 bottom-1/2 right-0 md:bottom-0 md:right-[min(28rem,100%)] z-50 flex flex-col gap-3 bg-background p-4"
     >
       <div className="flex items-start justify-between gap-3">
         <p className="text-sm">

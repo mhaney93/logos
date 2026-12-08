@@ -600,6 +600,7 @@ function GraphInner({
             support={clause.support}
             category={clause.category}
             hidden={i < sidebarStack.length - 1}
+            splitBelow={argumentId !== null}
             onClose={closeSidebar}
             onShowArgument={premisesOf.has(clause.id) ? () => setArgumentId(clause.id) : undefined}
           />
